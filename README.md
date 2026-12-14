@@ -37,34 +37,6 @@
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
 </p>
 
----
-
-## 📈 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DhruvXIX&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DhruvXIX&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=DhruvXIX&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DhruvXIX&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
-</p>
-
----
-
-## 🚀 Featured projects
-
-
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**Project name**](https://github.com/DhruvXIX/REPO) | One line on what it does and why it matters | Kotlin, Azure |
-| [**Project name**](https://github.com/DhruvXIX/REPO) | One line on what it does and why it matters | Python, pandas |
-| [**Project name**](https://github.com/DhruvXIX/REPO) | One line on what it does and why it matters | React, SQL |
 
 ---
 
