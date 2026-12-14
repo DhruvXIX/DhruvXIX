@@ -33,7 +33,7 @@
 **Frameworks, cloud & data**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,azure,pandas,sklearn,github,git,vscode,androidstudio&theme=dark" alt="tools" />
+  <img src="https://skillicons.dev/icons?i=react,azure,sklearn,github,git,vscode,androidstudio&theme=dark" alt="tools" />
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
 </p>
 
